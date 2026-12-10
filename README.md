@@ -116,3 +116,23 @@ Alertas de productos por reponer.
 Mensajes de validación cuando existan datos incorrectos.
 
 ## Evidencias del funcionamiento del sistema
+
+### 1. Registro del Producto
+
+![Primera evidencia](primera.png)
+
+### 2. Validacion de salida y control de existencia
+
+![Segunda evidencia](segunda.png)
+
+### 3. Alerta de reposicion de inventario
+
+![Tercera evidencia](tercera.png)
+
+### 4. Registro de entrada y actualizacion del inventario
+![Resultado final](final.png)
+
+
+
+
+                                                           Feliz Navidad!!!!
